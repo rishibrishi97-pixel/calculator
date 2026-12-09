@@ -22,6 +22,7 @@ To design and develop a simple calculator using HTML, CSS, and JavaScript to per
 
 
 ## OUTPUT
+<img width="1560" height="945" alt="Screenshot 2026-12-06 232224" src="https://github.com/user-attachments/assets/8c63655a-e14f-4fd6-b65e-fa4c50959b6a" />
 
 
 ## RESULT
